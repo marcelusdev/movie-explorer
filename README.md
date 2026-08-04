@@ -7,13 +7,13 @@
 
 # English
 
-# Movie Explorer
+# 🎞️ Movie Explorer
 
 A web application that displays popular movies using the TMDb API.
 
 ---
 
-## Preview
+## 📷 Preview
 
 ![Movies](img/movies.png)
 ![Poster](img/poster.png)
@@ -21,7 +21,7 @@ A web application that displays popular movies using the TMDb API.
 
 ---
 
-## Features
+## 🚀 Features
 
 - Browse popular movies
 - View movie posters
@@ -44,7 +44,7 @@ You can obtain a free API key by creating an account on **The Movie Database (TM
 
 ---
 
-## Technologies
+## 🛠 Technologies
 
 - HTML5
 - CSS3
@@ -54,20 +54,20 @@ You can obtain a free API key by creating an account on **The Movie Database (TM
 
 ---
 
-## Installation
+## ⚙️ Installation
 
 1. Clone the repository
 2. Open `index.html` in your browser
 
 ---
 
-## What I Learned
+## 📚 What I Learned
 
 This project helped me practice working with REST APIs, asynchronous JavaScript using the Fetch API, and dynamic DOM manipulation.
 
 ---
 
-## Author
+## 👨‍💻 Author
 
 Marcelo Eduardo
 
@@ -78,13 +78,13 @@ Marcelo Eduardo
 
 # Português
 
-# Explorador de Filmes
+# 🎞️ Explorador de Filmes
 
 Uma aplicação web que exibe filmes populares utilizando a API do TMDB.
 
 ---
 
-## Prévia
+## 📷 Prévia
 
 ![Movies](img/movies.png)
 ![Poster](img/poster.png)
@@ -92,7 +92,7 @@ Uma aplicação web que exibe filmes populares utilizando a API do TMDB.
 
 ---
 
-## Funcionalidades
+## 🚀 Funcionalidades
 
 * Navegação por filmes populares
 * Visualização dos pôsteres dos filmes
@@ -118,7 +118,7 @@ Você pode obter uma chave gratuita criando uma conta no **The Movie Database (T
 
 ---
 
-## Tecnologias
+## 🛠 Tecnologias
 
 * HTML5
 * CSS3
@@ -128,20 +128,20 @@ Você pode obter uma chave gratuita criando uma conta no **The Movie Database (T
 
 ---
 
-## Instalação
+## ⚙️ Instalação
 
 1. Clone o repositório.
 2. Abra o arquivo `index.html` em seu navegador.
 
 ---
 
-## O que Aprendi
+## 📚 O que Aprendi
 
 Este projeto me ajudou a praticar o consumo de APIs REST, JavaScript assíncrono utilizando a Fetch API e a manipulação dinâmica do DOM.
 
 ---
 
-## Autor
+## 👨‍💻 Autor
 
 **Marcelo Eduardo**
 
