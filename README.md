@@ -71,8 +71,8 @@ This project helped me practice working with REST APIs, asynchronous JavaScript 
 
 Marcelo Eduardo
 
-GitHub: https://github.com/marcelusdev
-LinkedIn: https://linkedin.com/in/marcelo-eduardo-660855424
+- GitHub: https://github.com/marcelusdev
+- LinkedIn: https://linkedin.com/in/marcelo-eduardo-660855424
 
 ---
 
@@ -145,5 +145,5 @@ Este projeto me ajudou a praticar o consumo de APIs REST, JavaScript assíncrono
 
 **Marcelo Eduardo**
 
-GitHub: https://github.com/marcelusdev
-LinkedIn: https://linkedin.com/in/marcelo-eduardo-660855424
+- GitHub: https://github.com/marcelusdev
+- LinkedIn: https://linkedin.com/in/marcelo-eduardo-660855424
